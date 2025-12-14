@@ -1,5 +1,5 @@
 # 💫 About Me:
-working in aImL , AGENTIC AI , automation<br>interested in contributions, opensource, Natural language processing<br>,research and many
+working in  AiML , AGENTIC AI , automation<br>interested in contributions, opensource, Natural language processing<br>,research and many
 
 
 ## 🌐 Socials:
